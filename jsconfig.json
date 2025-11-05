@@ -9,5 +9,5 @@
     "exactOptionalPropertyTypes": true,
     "useUnknownInCatchVariables": false
   },
-  "include": ["src/**/*.js", "src/**/*.ts", "lib/**/*.d.ts", "test/**/*.js"]
+  "include": ["src/**/*.js", "src/**/*.ts", "lib/**/*.d.ts", "test/**/*.js", "sveltekit-app/src/lib/account.svelte.js"]
 }

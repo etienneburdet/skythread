@@ -1,14 +1,11 @@
 <script>
   import LikeStatsTable from './LikeStatsTable.svelte';
-  import { LikeStats } from '../tools/like_stats.js';
 
   let timeRangeDays = $state(7);
   let progress = $state();
   let scanInProgress = $derived(progress !== undefined);
   let givenLikesUsers = $state();
   let receivedLikesUsers = $state();
-
-  let likeStats = new LikeStats();
 
   async function startScan(e) {
     e.preventDefault();
@@ -17,13 +14,8 @@
       givenLikesUsers = undefined;
       receivedLikesUsers = undefined;
 
-      let result = await likeStats.findLikes(timeRangeDays, (p) => { progress = p });
-
-      givenLikesUsers = result.givenLikes;
-      receivedLikesUsers = result.receivedLikes;
       progress = undefined;
     } else {
-      likeStats.stopScan();
       progress = undefined;
     }
   }

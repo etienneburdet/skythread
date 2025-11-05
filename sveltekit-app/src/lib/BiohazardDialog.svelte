@@ -1,5 +1,5 @@
 <script>
-  import { account } from '../models/account.svelte.js';
+  import { account } from './account.svelte.js';
 
   let { onConfirm, onClose } = $props();
 

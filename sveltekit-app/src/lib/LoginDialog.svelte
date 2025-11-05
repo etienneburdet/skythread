@@ -1,6 +1,4 @@
 <script>
-  import { submitLogin } from '../skythread.js';
-
   let { onClose } = $props();
 
   let identifier = $state();
@@ -27,12 +25,6 @@
     loginField.blur();
     passwordField.blur();
 
-    try {
-      await submitLogin(identifier.trim(), password.trim());
-    } catch (error) {
-      submitting = false;
-      showError(error);
-    }
   }
 
   /** @param {Error} error */

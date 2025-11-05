@@ -1,7 +1,7 @@
 import { $, $id, atURI, escapeHTML, sameDay, sanitizeHTML, showError } from './utils.js';
 import { $tag } from './utils_ts.js';
 import { Post, BlockedPost, MissingPost, DetachedQuotePost } from './models/posts.js';
-import { account } from './models/account.svelte.js';
+import { account } from '../sveltekit-app/src/lib/account.svelte.js';
 import { InlineLinkEmbed } from './models/embeds.js';
 import { APIError } from './api/api.js';
 import { EmbedComponent } from './embed_component.js';

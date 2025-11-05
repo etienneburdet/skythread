@@ -1,5 +1,5 @@
-import { BlueskyAPI } from '../api/api.js';
-import { pdsEndpointForIdentifier } from '../api/identity.js';
+import { BlueskyAPI } from '../../../src/api/api.js';
+import { pdsEndpointForIdentifier } from '../../../src/api/identity.js';
 
 class Account {
 

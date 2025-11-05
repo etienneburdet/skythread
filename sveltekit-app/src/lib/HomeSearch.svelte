@@ -1,6 +1,4 @@
 <script>
-  import { getBaseLocation, linkToHashtagPage, linkToPostById, parseBlueskyPostURL } from '../router.js';
-
   let query = $state();
   let searchField;
 

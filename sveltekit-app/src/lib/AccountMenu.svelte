@@ -1,7 +1,5 @@
 <script>
-  import { showLoginDialog } from '../skythread.js';
-  import { account } from '../models/account.svelte.js';
-  import { getBaseLocation } from '../router.js';
+  import { account } from './account.svelte.js';
   import AccountMenuButton from './AccountMenuButton.svelte';
   import LoadableImage from './LoadableImage.svelte';
 
@@ -48,7 +46,7 @@
   function showLoginScreen(e) {
     e.preventDefault();
 
-    showLoginDialog();
+    // showLoginDialog();
     menuVisible = false;
   }
 
@@ -105,7 +103,7 @@
       <AccountMenuButton onclick={logOut} label="Log out" />
     {/if}
 
-    <li class="link"><a href="{getBaseLocation()}">Home</a></li>
+    <li class="link"><a href="/">Home</a></li>
     <li class="link"><a href="?page=posting_stats">Posting stats</a></li>
     <li class="link"><a href="?page=like_stats">Like stats</a></li>
     <li class="link"><a href="?page=search">Timeline search</a></li>
